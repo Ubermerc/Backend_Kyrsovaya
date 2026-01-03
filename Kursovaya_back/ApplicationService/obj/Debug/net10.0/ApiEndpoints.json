@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "ApplicationService.Controllers.JobApplicationsController",
+    "Method": "Apply",
+    "RelativePath": "api/JobApplications",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicationService.DTO.CreateJobApplicationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApplicationService.Controllers.JobApplicationsController",
+    "Method": "GetByJob",
+    "RelativePath": "api/JobApplications/by-job/{jobId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jobId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

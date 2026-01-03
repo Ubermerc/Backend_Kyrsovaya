@@ -1,0 +1,1474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\applicationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\applicationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\controllers\\employerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\controllers\\employerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\consumers\\employercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\consumers\\employercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\consumers\\jobapplicationcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\consumers\\jobapplicationcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\jobservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\jobservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\service\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\service\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\rolenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\rolenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\profileservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\profileservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\controllers\\jobapplicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\controllers\\jobapplicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\consumers\\resumecreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\consumers\\resumecreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\dto\\createjobapplicationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\dto\\createjobapplicationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\dto\\createjobapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\dto\\createjobapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\shared.contracts\\shared.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\shared.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\dto\\createexperiencerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\dto\\createexperiencerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\shared.contracts\\events\\employerevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\events\\employerevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\models\\profiledbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\models\\profiledbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\dto\\updateresumerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\dto\\updateresumerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\dto\\resumeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\dto\\resumeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\dto\\createskillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\dto\\createskillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\dto\\createresumerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\dto\\createresumerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2183A463-36BF-4DD7-AB83-33410566D398}|ClassLibrary1\\Jwt.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\classlibrary1\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2183A463-36BF-4DD7-AB83-33410566D398}|ClassLibrary1\\Jwt.csproj|solutionrelative:classlibrary1\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\models\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\models\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\models\\jobdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\models\\jobdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\models\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\models\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\models\\createjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\models\\createjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\dto\\employerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\dto\\employerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\dto\\createemployerprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\dto\\createemployerprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\consumers\\usercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\consumers\\usercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\models\\changepasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\models\\changepasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\migrations\\20251220144932_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\migrations\\20251220144932_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\model\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\model\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\model\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\model\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\model\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\model\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\migrations\\20260103005132_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\migrations\\20260103005132_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\migrations\\20260102223313_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\migrations\\20260102223313_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\consumers\\resumeupdatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\consumers\\resumeupdatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\service\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\service\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\shared.contracts\\events\\userevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\events\\userevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260103004755_Init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260103004755_Init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\applicationservice\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{211C15E5-EF47-4AC7-9178-F903E7093F02}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102202841_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApplicationService\\Migrations\\20260102202841_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\shared.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B57DC7E8-83B6-404C-8F14-042C237BE349}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\migrations\\20251222170307_jobinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\migrations\\20251222170307_jobinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225191126_InitProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProfileService\\Migrations\\20251225191126_InitProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\kursovaya_back.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\kursovaya_back.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\migrations\\jobdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\migrations\\jobdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\jobservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\jobservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\AuthService\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthService\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\kursovaya_back\\migrations\\20251220145236_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA6C30B5-08B9-9033-829E-8F4FFDD2C9E2}|Kursovaya_back\\AuthService.csproj|solutionrelative:kursovaya_back\\migrations\\20251220145236_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\jobservice\\migrations\\job\\20251224224856_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509E8C45-C3BA-127D-4C1C-B527ED4B12D8}|JobService\\JobService.csproj|solutionrelative:jobservice\\migrations\\job\\20251224224856_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\migrations\\20251225220043_fixexperiencetimestamps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\migrations\\20251225220043_fixexperiencetimestamps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\migrations\\20251225211105_changeskillleveltoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\migrations\\20251225211105_changeskillleveltoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|c:\\users\\gruw0\\source\\repos\\kursovaya_back\\profileservice\\migrations\\20251225192835_initprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96BC5EDA-9987-44E2-8EE2-D08912E2CE13}|ProfileService\\ProfileService.csproj|solutionrelative:profileservice\\migrations\\20251225192835_initprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResumeController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\ResumeController.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Controllers\\ResumeController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\ResumeController.cs",
+              "RelativeToolTip": "ProfileService\\Controllers\\ResumeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:59:51.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExperienceController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\ExperienceController.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Controllers\\ExperienceController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\ExperienceController.cs",
+              "RelativeToolTip": "ProfileService\\Controllers\\ExperienceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:24:04.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SkillController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\SkillController.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Controllers\\SkillController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\SkillController.cs",
+              "RelativeToolTip": "ProfileService\\Controllers\\SkillController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T20:50:25.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JobService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\JobService.csproj",
+              "RelativeDocumentMoniker": "JobService\\JobService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\JobService.csproj",
+              "RelativeToolTip": "JobService\\JobService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-21T23:43:26.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobApplicationCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\JobApplicationCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "JobService\\Consumers\\JobApplicationCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\JobApplicationCreatedConsumer.cs",
+              "RelativeToolTip": "JobService\\Consumers\\JobApplicationCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T22:36:33.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployerCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\EmployerCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "JobService\\Consumers\\EmployerCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\EmployerCreatedConsumer.cs",
+              "RelativeToolTip": "JobService\\Consumers\\EmployerCreatedConsumer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:43:15.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployersController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Controllers\\EmployersController.cs",
+              "RelativeDocumentMoniker": "JobService\\Controllers\\EmployersController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Controllers\\EmployersController.cs*",
+              "RelativeToolTip": "JobService\\Controllers\\EmployersController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:54:42.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\ApplicationService.csproj",
+              "RelativeDocumentMoniker": "ApplicationService\\ApplicationService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\ApplicationService.csproj",
+              "RelativeToolTip": "ApplicationService\\ApplicationService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T20:15:57.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:46:05.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Service\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Service\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Service\\JwtTokenService.cs",
+              "RelativeToolTip": "Kursovaya_back\\Service\\JwtTokenService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:34:43.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\AuthService.csproj",
+              "RelativeDocumentMoniker": "Kursovaya_back\\AuthService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\AuthService.csproj",
+              "RelativeToolTip": "Kursovaya_back\\AuthService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-20T14:44:51.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoleNames.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\RoleNames.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\RoleNames.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\RoleNames.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\RoleNames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:47:13.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProfileService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\ProfileService.csproj",
+              "RelativeDocumentMoniker": "ProfileService\\ProfileService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\ProfileService.csproj",
+              "RelativeToolTip": "ProfileService\\ProfileService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-25T18:48:03.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Kursovaya_back\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwBMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:47:13.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JobApplicationsController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Controllers\\JobApplicationsController.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Controllers\\JobApplicationsController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Controllers\\JobApplicationsController.cs",
+              "RelativeToolTip": "ApplicationService\\Controllers\\JobApplicationsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:29:15.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResumeCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Consumers\\ResumeCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Consumers\\ResumeCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Consumers\\ResumeCreatedConsumer.cs",
+              "RelativeToolTip": "ApplicationService\\Consumers\\ResumeCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:34:51.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateJobApplicationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\DTO\\CreateJobApplicationRequest.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\DTO\\CreateJobApplicationRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\DTO\\CreateJobApplicationRequest.cs",
+              "RelativeToolTip": "ApplicationService\\DTO\\CreateJobApplicationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:59:44.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateJobApplicationDto.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\DTO\\CreateJobApplicationDto.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\DTO\\CreateJobApplicationDto.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\DTO\\CreateJobApplicationDto.cs",
+              "RelativeToolTip": "ApplicationService\\DTO\\CreateJobApplicationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:38:39.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JobsController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Controllers\\JobsController.cs",
+              "RelativeDocumentMoniker": "JobService\\Controllers\\JobsController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Controllers\\JobsController.cs",
+              "RelativeToolTip": "JobService\\Controllers\\JobsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:18:21.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\AuthResponse.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:46:17.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Shared.Contracts.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Shared.Contracts.csproj",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Shared.Contracts.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Shared.Contracts.csproj",
+              "RelativeToolTip": "Shared.Contracts\\Shared.Contracts.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T20:44:43.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateExperienceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateExperienceRequest.cs",
+              "RelativeDocumentMoniker": "ProfileService\\DTO\\CreateExperienceRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateExperienceRequest.cs",
+              "RelativeToolTip": "ProfileService\\DTO\\CreateExperienceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:23:26.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmployerEvents.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Events\\EmployerEvents.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Events\\EmployerEvents.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Events\\EmployerEvents.cs",
+              "RelativeToolTip": "Shared.Contracts\\Events\\EmployerEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:37:50.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ProfileService\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\WeatherForecast.cs",
+              "RelativeToolTip": "ProfileService\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T20:00:58.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Program.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Program.cs",
+              "RelativeToolTip": "ProfileService\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:47:43.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Models\\Skill.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Skill.cs",
+              "RelativeToolTip": "ProfileService\\Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:03:46.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Resume.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Resume.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Models\\Resume.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Resume.cs",
+              "RelativeToolTip": "ProfileService\\Models\\Resume.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:03:16.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProfileDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\ProfileDbContext.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Models\\ProfileDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\ProfileDbContext.cs",
+              "RelativeToolTip": "ProfileService\\Models\\ProfileDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:00:43.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Experience.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Experience.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Models\\Experience.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Models\\Experience.cs",
+              "RelativeToolTip": "ProfileService\\Models\\Experience.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:04:08.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateResumeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\UpdateResumeRequest.cs",
+              "RelativeDocumentMoniker": "ProfileService\\DTO\\UpdateResumeRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\UpdateResumeRequest.cs",
+              "RelativeToolTip": "ProfileService\\DTO\\UpdateResumeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:40:46.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ResumeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\ResumeResponse.cs",
+              "RelativeDocumentMoniker": "ProfileService\\DTO\\ResumeResponse.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\ResumeResponse.cs",
+              "RelativeToolTip": "ProfileService\\DTO\\ResumeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:30:11.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateSkillRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateSkillRequest.cs",
+              "RelativeDocumentMoniker": "ProfileService\\DTO\\CreateSkillRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateSkillRequest.cs",
+              "RelativeToolTip": "ProfileService\\DTO\\CreateSkillRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T20:49:49.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateResumeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateResumeRequest.cs",
+              "RelativeDocumentMoniker": "ProfileService\\DTO\\CreateResumeRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\DTO\\CreateResumeRequest.cs",
+              "RelativeToolTip": "ProfileService\\DTO\\CreateResumeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:29:50.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ProfileService\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T20:03:47.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ClassLibrary1\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ClassLibrary1\\JwtOptions.cs",
+              "RelativeToolTip": "ClassLibrary1\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:34:36.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Program.cs",
+              "RelativeDocumentMoniker": "JobService\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Program.cs",
+              "RelativeToolTip": "JobService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T21:17:20.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\UpdateJobRequest.cs",
+              "RelativeDocumentMoniker": "JobService\\Models\\UpdateJobRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\UpdateJobRequest.cs",
+              "RelativeToolTip": "JobService\\Models\\UpdateJobRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:44:04.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "JobDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\JobDbContext.cs",
+              "RelativeDocumentMoniker": "JobService\\Models\\JobDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\JobDbContext.cs",
+              "RelativeToolTip": "JobService\\Models\\JobDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:53:28.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "JobService\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\Job.cs",
+              "RelativeToolTip": "JobService\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:01:33.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\Employer.cs",
+              "RelativeDocumentMoniker": "JobService\\Models\\Employer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\Employer.cs",
+              "RelativeToolTip": "JobService\\Models\\Employer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:41:47.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\CreateJobRequest.cs",
+              "RelativeDocumentMoniker": "JobService\\Models\\CreateJobRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Models\\CreateJobRequest.cs",
+              "RelativeToolTip": "JobService\\Models\\CreateJobRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:40:59.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EmployerResponse.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\DTO\\EmployerResponse.cs",
+              "RelativeDocumentMoniker": "JobService\\DTO\\EmployerResponse.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\DTO\\EmployerResponse.cs",
+              "RelativeToolTip": "JobService\\DTO\\EmployerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:53:28.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateEmployerProfileRequest.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\DTO\\CreateEmployerProfileRequest.cs",
+              "RelativeDocumentMoniker": "JobService\\DTO\\CreateEmployerProfileRequest.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\DTO\\CreateEmployerProfileRequest.cs",
+              "RelativeToolTip": "JobService\\DTO\\CreateEmployerProfileRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:53:05.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\UserCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "JobService\\Consumers\\UserCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Consumers\\UserCreatedConsumer.cs",
+              "RelativeToolTip": "JobService\\Consumers\\UserCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:42:57.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Program.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Program.cs",
+              "RelativeToolTip": "Kursovaya_back\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:39:51.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\RegisterModel.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:45:55.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:45:16.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ChangePasswordModel.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\ChangePasswordModel.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Models\\ChangePasswordModel.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Models\\ChangePasswordModel.cs",
+              "RelativeToolTip": "Kursovaya_back\\Models\\ChangePasswordModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:58:08.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20251220144932_Init.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Migrations\\20251220144932_Init.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Migrations\\20251220144932_Init.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Migrations\\20251220144932_Init.cs",
+              "RelativeToolTip": "Kursovaya_back\\Migrations\\20251220144932_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:49:33.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Program.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Program.cs",
+              "RelativeToolTip": "ApplicationService\\Program.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:15:55.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Resume.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\Resume.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Model\\Resume.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\Resume.cs",
+              "RelativeToolTip": "ApplicationService\\Model\\Resume.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:33:32.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "JobApplication.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\JobApplication.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Model\\JobApplication.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\JobApplication.cs",
+              "RelativeToolTip": "ApplicationService\\Model\\JobApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:26:17.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Model\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Model\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ApplicationService\\Model\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:26:58.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260103005132_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260103005132_Initial.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260103005132_Initial.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260103005132_Initial.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260103005132_Initial.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAUwFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:51:32.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260102223313_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102223313_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102223313_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102223313_InitialCreate.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102223313_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T22:33:13.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ResumeUpdatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Consumers\\ResumeUpdatedConsumer.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Consumers\\ResumeUpdatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Consumers\\ResumeUpdatedConsumer.cs",
+              "RelativeToolTip": "ApplicationService\\Consumers\\ResumeUpdatedConsumer.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAADMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:41:36.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\appsettings.json",
+              "RelativeDocumentMoniker": "Kursovaya_back\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\appsettings.json",
+              "RelativeToolTip": "Kursovaya_back\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T14:47:37.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Service\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Service\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Service\\IJwtTokenService.cs",
+              "RelativeToolTip": "Kursovaya_back\\Service\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:34:04.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UserEvents.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Events\\UserEvents.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Events\\UserEvents.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Events\\UserEvents.cs",
+              "RelativeToolTip": "Shared.Contracts\\Events\\UserEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:37:29.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProfileService\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\appsettings.json",
+              "RelativeToolTip": "ProfileService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T18:47:44.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\appsettings.json",
+              "RelativeDocumentMoniker": "JobService\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\appsettings.json",
+              "RelativeToolTip": "JobService\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T21:34:32.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\appsettings.json",
+              "RelativeDocumentMoniker": "ApplicationService\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\appsettings.json",
+              "RelativeToolTip": "ApplicationService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T20:16:02.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20260103004755_Init1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260103004755_Init1.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260103004755_Init1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260103004755_Init1.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260103004755_Init1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:47:55.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20260103004934_InitialCreate123.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\Application\\20260103004934_InitialCreate123.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:49:34.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T00:33:51.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "JobService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "JobService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T22:51:38.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Kursovaya_back\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T22:49:53.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260102214604_FixJobApplicationJobId3.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102214604_FixJobApplicationJobId3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:46:04.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20260102213834_FixJobApplicationJobId2.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102213834_FixJobApplicationJobId2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:38:34.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20260102213711_FixJobApplicationJobId1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102213711_FixJobApplicationJobId1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:37:11.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20260102211804_FixJobApplicationJobId.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102211804_FixJobApplicationJobId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:18:04.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20260102211350_FixJobApplicationJobId.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102211350_FixJobApplicationJobId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:13:50.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20260102202841_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102202841_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ApplicationService\\Migrations\\20260102202841_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ApplicationService\\Migrations\\20260102202841_InitialCreate.cs",
+              "RelativeToolTip": "ApplicationService\\Migrations\\20260102202841_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:28:41.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Class1.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Class1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Shared.Contracts\\Class1.cs",
+              "RelativeToolTip": "Shared.Contracts\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:36:21.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "20251225220043_FixExperienceTimestamps.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225220043_FixExperienceTimestamps.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Migrations\\20251225220043_FixExperienceTimestamps.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225220043_FixExperienceTimestamps.cs",
+              "RelativeToolTip": "ProfileService\\Migrations\\20251225220043_FixExperienceTimestamps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:00:43.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "20251225211105_ChangeSkillLevelToEnum.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225211105_ChangeSkillLevelToEnum.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Migrations\\20251225211105_ChangeSkillLevelToEnum.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225211105_ChangeSkillLevelToEnum.cs",
+              "RelativeToolTip": "ProfileService\\Migrations\\20251225211105_ChangeSkillLevelToEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:11:06.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "20251225192835_InitProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225192835_InitProfile.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Migrations\\20251225192835_InitProfile.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225192835_InitProfile.cs",
+              "RelativeToolTip": "ProfileService\\Migrations\\20251225192835_InitProfile.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAABBwBoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:28:36.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProfileService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProfileService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T20:00:33.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "20251222170307_JobInit.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\20251222170307_JobInit.cs",
+              "RelativeDocumentMoniker": "JobService\\Migrations\\20251222170307_JobInit.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\20251222170307_JobInit.cs",
+              "RelativeToolTip": "JobService\\Migrations\\20251222170307_JobInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:03:07.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "20251225191126_InitProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225191126_InitProfile.cs",
+              "RelativeDocumentMoniker": "ProfileService\\Migrations\\20251225191126_InitProfile.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\ProfileService\\Migrations\\20251225191126_InitProfile.cs",
+              "RelativeToolTip": "ProfileService\\Migrations\\20251225191126_InitProfile.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:11:26.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "20251224224856_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\Job\\20251224224856_InitialCreate.cs",
+              "RelativeDocumentMoniker": "JobService\\Migrations\\Job\\20251224224856_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\Job\\20251224224856_InitialCreate.cs",
+              "RelativeToolTip": "JobService\\Migrations\\Job\\20251224224856_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T22:48:56.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Kursovaya_back.http",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Kursovaya_back.http",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Kursovaya_back.http",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Kursovaya_back.http",
+              "RelativeToolTip": "Kursovaya_back\\Kursovaya_back.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-20T14:48:29.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "JobDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\JobDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "JobService\\Migrations\\JobDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\Migrations\\JobDbContextModelSnapshot.cs",
+              "RelativeToolTip": "JobService\\Migrations\\JobDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T19:03:01.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "JobService.http",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\JobService.http",
+              "RelativeDocumentMoniker": "JobService\\JobService.http",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\JobService\\JobService.http",
+              "RelativeToolTip": "JobService\\JobService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-21T21:22:40.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAPIUAAAAAAAAAAAlwAQVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-22T17:01:27.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\AuthService\\Class1.cs",
+              "RelativeDocumentMoniker": "AuthService\\Class1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\AuthService\\Class1.cs",
+              "RelativeToolTip": "AuthService\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:34:09.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20251220145236_Init1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Migrations\\20251220145236_Init1.cs",
+              "RelativeDocumentMoniker": "Kursovaya_back\\Migrations\\20251220145236_Init1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursovaya_back\\Kursovaya_back\\Migrations\\20251220145236_Init1.cs",
+              "RelativeToolTip": "Kursovaya_back\\Migrations\\20251220145236_Init1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:52:36.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

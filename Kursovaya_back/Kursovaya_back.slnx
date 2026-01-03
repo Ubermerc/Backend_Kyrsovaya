@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ApplicationService/ApplicationService.csproj" Id="211c15e5-ef47-4ac7-9178-f903e7093f02" />
+  <Project Path="ClassLibrary1/Jwt.csproj" Id="2183a463-36bf-4dd7-ab83-33410566d398" />
+  <Project Path="JobService/JobService.csproj" />
+  <Project Path="Kursovaya_back/AuthService.csproj" />
+  <Project Path="ProfileService/ProfileService.csproj" Id="96bc5eda-9987-44e2-8ee2-d08912e2ce13" />
+  <Project Path="Shared.Contracts/Shared.Contracts.csproj" Id="b57dc7e8-83b6-404c-8f14-042c237be349" />
+</Solution>

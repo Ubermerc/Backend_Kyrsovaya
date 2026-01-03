@@ -1,0 +1,11 @@
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\bin\Debug\net10.0\Jwr.deps.json
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\bin\Debug\net10.0\Jwr.dll
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\bin\Debug\net10.0\Jwr.pdb
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.AssemblyInfoInputs.cache
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.AssemblyInfo.cs
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.csproj.CoreCompileInputs.cache
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.dll
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\refint\Jwr.dll
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\Jwr.pdb
+C:\Users\gruw0\source\repos\Kursovaya_back\ClassLibrary1\obj\Debug\net10.0\ref\Jwr.dll
